@@ -1,0 +1,4 @@
+[[redirects]]
+  from = "/"
+  to = "/bonki-sitelink.html"
+  status = 200
